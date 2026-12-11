@@ -1,7 +1,7 @@
 import './Footer.css';
 
 const repo = 'https://github.com/modintel/modintel';
-const docs = 'https://natanim.dev/blog';
+const docs = 'https://natanim.com/blog';
 const sponsor = 'https://github.com/sponsors/modintel';
 
 const GhIcon = ({ size = 14 }) => (
