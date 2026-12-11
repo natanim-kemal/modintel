@@ -1,7 +1,7 @@
 import './Hero.css';
 
 const repo = 'https://github.com/modintel/modintel';
-const docs = 'https://natanim.dev/blog';
+const docs = 'https://natanim.com/blog';
 
 const Hero = () => {
   return (
